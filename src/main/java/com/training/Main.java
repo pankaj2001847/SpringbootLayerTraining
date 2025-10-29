@@ -13,7 +13,9 @@ public class Main {
         ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
         System.out.println("Spring Container is initialized");
         UserInterface userInterface = context.getBean(UserInterface.class);
-        userInterface.AddController("Name", "John Doe");
-        userInterface.GetController();
+        userInterface.AddController("AIR0001", "John Doe");
+        userInterface.AddController("AIR0002", "Smith Jane");
+        userInterface.AddController("AIR0003", "Nick Fury");
+        userInterface.GetController().forEach((k,v) -> System.out.println("Key: " + k + ", Value: " + v));
         }
     }

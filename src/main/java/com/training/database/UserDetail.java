@@ -14,10 +14,8 @@ public class UserDetail {
         userDetail.put(key, value);
     }
 
-    public void getUserDetail() {
-        userDetail.forEach((key, value) -> {
-            System.out.println(key + ": " + value);
-        });
+    public Map<String,String>  getUserDetail() {
+        return userDetail;
     }
 
 }

@@ -3,6 +3,8 @@ package com.training.repository;
 import com.training.database.UserDetail;
 import org.springframework.stereotype.Repository;
 
+import java.util.Map;
+
 @Repository
 public class UserRepository {
     UserDetail userDetail;
@@ -14,8 +16,8 @@ public class UserRepository {
         userDetail.addUserDetail(key, value);
     }
 
-    public void GetRepository() {
-        userDetail.getUserDetail();
+    public Map<String,String> GetRepository() {
+        return userDetail.getUserDetail();
     }
 
 
