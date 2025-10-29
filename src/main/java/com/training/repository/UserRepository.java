@@ -1,5 +1,6 @@
 package com.training.repository;
 
+import com.training.database.User;
 import com.training.database.UserDetail;
 import org.springframework.stereotype.Repository;
 
@@ -12,11 +13,11 @@ public class UserRepository {
     public UserRepository(UserDetail userDetail) {
         this.userDetail = userDetail;
     }
-    public void AddRepository(String key, String value) {
+    public void AddRepository(String key, User value) {
         userDetail.addUserDetail(key, value);
     }
 
-    public Map<String,String> GetRepository() {
+    public Map<String,User> GetRepository() {
         return userDetail.getUserDetail();
     }
 

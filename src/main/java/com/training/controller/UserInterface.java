@@ -1,5 +1,6 @@
 package com.training.controller;
 
+import com.training.database.User;
 import com.training.service.UserService;
 import org.springframework.stereotype.Component;
 import org.springframework.stereotype.Controller;
@@ -13,10 +14,10 @@ public class UserInterface {
     public UserInterface(UserService userService) {
         this.userService = userService;
     }
-    public void AddController(String key, String value) {
+    public void AddController(String key, User value) {
         userService.AddService(key, value);
     }
-    public Map<String,String> GetController() {
+    public Map<String,User> GetController() {
         return userService.GetService();
     }
 }

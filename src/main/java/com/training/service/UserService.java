@@ -1,5 +1,6 @@
 package com.training.service;
 
+import com.training.database.User;
 import com.training.repository.UserRepository;
 import org.springframework.stereotype.Service;
 
@@ -15,10 +16,10 @@ public class UserService {
         this.userRepository = userRepository;
     }
 
-    public void AddService(String key, String value) {
+    public void AddService(String key, User value) {
         userRepository.AddRepository(key, value);
     }
-    public Map<String,String> GetService() {
+    public Map<String,User> GetService() {
         return userRepository.GetRepository();
     }
 }
